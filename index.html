@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Enhanced JSON Data Viewer</title>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🔍 Data Viewer</h1>
+
+    <select id="mode">
+        <option value="jsonplaceholder">User ID</option>
+        <option value="randomuser">Random User</option>
+    </select>
+
+    <input type="text" id="inputValue" placeholder="Enter User ID" />
+    <button onclick="fetchData()">Fetch Data</button>
+
+    <div id="result"></div>
+    
+    <!-- Dark/Light mode toggle button -->
+    <button id="theme-toggle">☀️</button>
+
+    <!-- Toastify JS for displaying notifications -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
